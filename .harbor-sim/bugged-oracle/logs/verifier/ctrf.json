@@ -1,0 +1,68 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 4,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784360706.149635,
+            "stop": 1784360706.173841
+        },
+        "tests": [
+            {
+                "name": ".harbor-sim/bugged-oracle/tests/test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0002041670000000051,
+                "start": 1784360706.160723,
+                "stop": 1784360706.1610281,
+                "retries": 0,
+                "file_path": ".harbor-sim/bugged-oracle/tests/test_outputs.py"
+            },
+            {
+                "name": ".harbor-sim/bugged-oracle/tests/test_outputs.py::test_report_valid_json",
+                "status": "passed",
+                "duration": 0.00017683299999998736,
+                "start": 1784360706.161109,
+                "stop": 1784360706.161346,
+                "retries": 0,
+                "file_path": ".harbor-sim/bugged-oracle/tests/test_outputs.py"
+            },
+            {
+                "name": ".harbor-sim/bugged-oracle/tests/test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0002617079999999994,
+                "start": 1784360706.16142,
+                "stop": 1784360706.173104,
+                "retries": 0,
+                "file_path": ".harbor-sim/bugged-oracle/tests/test_outputs.py",
+                "trace": "def test_total_requests():\n        \"\"\"The report counts every non-empty log line.\"\"\"\n        data = json.loads(REPORT.read_text())\n>       assert data[\"total_requests\"] == EXPECTED[\"total_requests\"]\nE       assert 999 == 6\n\n.harbor-sim/bugged-oracle/tests/test_outputs.py:25: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": ".harbor-sim/bugged-oracle/tests/test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.00019508200000001308,
+                "start": 1784360706.173213,
+                "stop": 1784360706.173474,
+                "retries": 0,
+                "file_path": ".harbor-sim/bugged-oracle/tests/test_outputs.py"
+            },
+            {
+                "name": ".harbor-sim/bugged-oracle/tests/test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.00016512499999996044,
+                "start": 1784360706.173553,
+                "stop": 1784360706.173773,
+                "retries": 0,
+                "file_path": ".harbor-sim/bugged-oracle/tests/test_outputs.py"
+            }
+        ]
+    }
+}

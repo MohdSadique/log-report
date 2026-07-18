@@ -1,0 +1,65 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 5,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784360237.963659,
+            "stop": 1784360237.974232
+        },
+        "tests": [
+            {
+                "name": ".harbor-sim/oracle/tests/test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0001940000000000136,
+                "start": 1784360237.9722,
+                "stop": 1784360237.9724932,
+                "retries": 0,
+                "file_path": ".harbor-sim/oracle/tests/test_outputs.py"
+            },
+            {
+                "name": ".harbor-sim/oracle/tests/test_outputs.py::test_report_valid_json",
+                "status": "passed",
+                "duration": 0.000169874999999986,
+                "start": 1784360237.972573,
+                "stop": 1784360237.972801,
+                "retries": 0,
+                "file_path": ".harbor-sim/oracle/tests/test_outputs.py"
+            },
+            {
+                "name": ".harbor-sim/oracle/tests/test_outputs.py::test_total_requests",
+                "status": "passed",
+                "duration": 0.00016145799999998933,
+                "start": 1784360237.972872,
+                "stop": 1784360237.973089,
+                "retries": 0,
+                "file_path": ".harbor-sim/oracle/tests/test_outputs.py"
+            },
+            {
+                "name": ".harbor-sim/oracle/tests/test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.00021174999999999666,
+                "start": 1784360237.973161,
+                "stop": 1784360237.973454,
+                "retries": 0,
+                "file_path": ".harbor-sim/oracle/tests/test_outputs.py"
+            },
+            {
+                "name": ".harbor-sim/oracle/tests/test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.000331041000000018,
+                "start": 1784360237.973713,
+                "stop": 1784360237.974136,
+                "retries": 0,
+                "file_path": ".harbor-sim/oracle/tests/test_outputs.py"
+            }
+        ]
+    }
+}

@@ -1,0 +1,68 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 4,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784364923.0319731,
+            "stop": 1784364923.0430217
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.00028850100000088474,
+                "start": 1784364923.038375,
+                "stop": 1784364923.0387938,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_valid_json",
+                "status": "passed",
+                "duration": 0.00021945700000092216,
+                "start": 1784364923.0388753,
+                "stop": 1784364923.0391603,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.00026408400000033083,
+                "start": 1784364923.0392272,
+                "stop": 1784364923.0422757,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests():\n        \"\"\"The report counts every non-empty log line.\"\"\"\n        data = json.loads(REPORT.read_text())\n>       assert data[\"total_requests\"] == EXPECTED[\"total_requests\"]\nE       assert 999 == 6\n\n/tests/test_outputs.py:25: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.00018316600000023442,
+                "start": 1784364923.042347,
+                "stop": 1784364923.0425844,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.00021487600000025253,
+                "start": 1784364923.0426357,
+                "stop": 1784364923.042913,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}

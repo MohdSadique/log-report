@@ -1,0 +1,80 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 0,
+            "failed": 5,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784360238.109341,
+            "stop": 1784360238.197435
+        },
+        "tests": [
+            {
+                "name": ".harbor-sim/nop/tests/test_outputs.py::test_report_exists",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0003769169999999905,
+                "start": 1784360238.1176991,
+                "stop": 1784360238.129956,
+                "retries": 0,
+                "file_path": ".harbor-sim/nop/tests/test_outputs.py",
+                "trace": "def test_report_exists():\n        \"\"\"The agent produced a report file at the required path.\"\"\"\n>       assert REPORT.exists(), \"no report.json found at /app/report.json\"\nE       AssertionError: no report.json found at /app/report.json\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json').exists\n\n.harbor-sim/nop/tests/test_outputs.py:14: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": ".harbor-sim/nop/tests/test_outputs.py::test_report_valid_json",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.00024766700000002084,
+                "start": 1784360238.130063,
+                "stop": 1784360238.14685,
+                "retries": 0,
+                "file_path": ".harbor-sim/nop/tests/test_outputs.py",
+                "trace": "def test_report_valid_json():\n        \"\"\"The report file contains valid JSON.\"\"\"\n>       json.loads(REPORT.read_text())\n\n.harbor-sim/nop/tests/test_outputs.py:19: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py:1256: in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py:1242: in open\n    return io.open(self, mode, buffering, encoding, errors, newline,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = PosixPath('/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json')\nname = '/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json'\nflags = 16777216, mode = 438\n\n    def _opener(self, name, flags, mode=0o666):\n        # A stub for the opener argument to built-in open()\n>       return self._accessor.open(self, flags, mode)\nE       FileNotFoundError: [Errno 2] No such file or directory: '/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json'\n\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py:1110: FileNotFoundError",
+                "message": "The test failed in the call phase"
+            },
+            {
+                "name": ".harbor-sim/nop/tests/test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.000457082999999997,
+                "start": 1784360238.146963,
+                "stop": 1784360238.162625,
+                "retries": 0,
+                "file_path": ".harbor-sim/nop/tests/test_outputs.py",
+                "trace": "def test_total_requests():\n        \"\"\"The report counts every non-empty log line.\"\"\"\n>       data = json.loads(REPORT.read_text())\n\n.harbor-sim/nop/tests/test_outputs.py:24: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py:1256: in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py:1242: in open\n    return io.open(self, mode, buffering, encoding, errors, newline,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = PosixPath('/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json')\nname = '/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json'\nflags = 16777216, mode = 438\n\n    def _opener(self, name, flags, mode=0o666):\n        # A stub for the opener argument to built-in open()\n>       return self._accessor.open(self, flags, mode)\nE       FileNotFoundError: [Errno 2] No such file or directory: '/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json'\n\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py:1110: FileNotFoundError",
+                "message": "The test failed in the call phase"
+            },
+            {
+                "name": ".harbor-sim/nop/tests/test_outputs.py::test_unique_ips",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0002565419999999985,
+                "start": 1784360238.1627688,
+                "stop": 1784360238.181215,
+                "retries": 0,
+                "file_path": ".harbor-sim/nop/tests/test_outputs.py",
+                "trace": "def test_unique_ips():\n        \"\"\"The report counts distinct client IP addresses.\"\"\"\n>       data = json.loads(REPORT.read_text())\n\n.harbor-sim/nop/tests/test_outputs.py:30: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py:1256: in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py:1242: in open\n    return io.open(self, mode, buffering, encoding, errors, newline,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = PosixPath('/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json')\nname = '/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json'\nflags = 16777216, mode = 438\n\n    def _opener(self, name, flags, mode=0o666):\n        # A stub for the opener argument to built-in open()\n>       return self._accessor.open(self, flags, mode)\nE       FileNotFoundError: [Errno 2] No such file or directory: '/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json'\n\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py:1110: FileNotFoundError",
+                "message": "The test failed in the call phase"
+            },
+            {
+                "name": ".harbor-sim/nop/tests/test_outputs.py::test_top_path",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0002197909999999692,
+                "start": 1784360238.181325,
+                "stop": 1784360238.1973429,
+                "retries": 0,
+                "file_path": ".harbor-sim/nop/tests/test_outputs.py",
+                "trace": "def test_top_path():\n        \"\"\"The report identifies the most requested path.\"\"\"\n>       data = json.loads(REPORT.read_text())\n\n.harbor-sim/nop/tests/test_outputs.py:36: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py:1256: in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py:1242: in open\n    return io.open(self, mode, buffering, encoding, errors, newline,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = PosixPath('/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json')\nname = '/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json'\nflags = 16777216, mode = 438\n\n    def _opener(self, name, flags, mode=0o666):\n        # A stub for the opener argument to built-in open()\n>       return self._accessor.open(self, flags, mode)\nE       FileNotFoundError: [Errno 2] No such file or directory: '/Users/sadique/Downloads/log-report/.harbor-sim/nop/app/report.json'\n\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py:1110: FileNotFoundError",
+                "message": "The test failed in the call phase"
+            }
+        ]
+    }
+}
